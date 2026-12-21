@@ -1,0 +1,56 @@
+/* الألوان: غيّر من هنا بس */
+:root {
+  --main: #f4483c;
+  --main-hover: #d9362b;
+  --page-bg: #121214;
+  --card-bg: #1f1f23;
+  --image-bg: #17171a;
+  --button-text: #ffffff;
+  --star: #ffc107;
+  --disabled: #6c757d
+}
+
+body { background: var(--page-bg); }
+.navbar { background: var(--card-bg); border-bottom: 3px solid var(--main); }
+.search { max-width: 430px; }
+.red { color: var(--main); }
+.star { color: var(--star); }
+.banner { background: linear-gradient(90deg, var(--page-bg) 30%, var(--main)); }
+
+.btn-main, .btn-main:hover, .filter.active {
+  background: var(--main);
+  color: var(--button-text);
+  border-color: var(--main);
+}
+.btn-main:hover { background: var(--main-hover); }
+.btn-main:disabled { background: var(--disabled); border-color: var(--disabled); color: var(--button-text); }
+.filter { border-color: #444; margin-right: 4px; }
+
+.card { background: var(--card-bg); }
+.image-box { height: 200px; background: var(--image-bg); color: var(--main); }
+
+.table { --bs-table-bg: transparent; }
+.cart-image {
+  width: 100px;
+  height: 65px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 9px;
+  background: var(--image-bg);
+  color: var(--main);
+}
+.btn-red { color: var(--main); border-color: var(--main); }
+.btn-red:hover { background: var(--main); color: var(--button-text); }
+
+.details-image {
+  height: 380px;
+  border: 1px solid #555;
+  background: var(--image-bg);
+  color: var(--main);
+  font-size: 32px;
+  text-align: center;
+}
+.in-stock { background: #198754; }
